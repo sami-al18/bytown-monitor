@@ -1,0 +1,2 @@
+Q1: One attempt is sufficient in this lab because the target is deliberately stopped to create a clear, immediate failure, production needs retries to avoid false alarms from temporary network or service glitches
+Q2: The target web server was stopped, so both HTTP checks failed; dependent alerts can report the same root cause, so configure dependencies to reduce duplicate notifications and alert noise
